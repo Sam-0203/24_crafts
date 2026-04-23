@@ -1,0 +1,13 @@
+<svg width="393" height="402" viewBox="0 0 393 402" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_123_1885" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="393" height="402">
+<rect width="393" height="401.733" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_123_1885)">
+</g>
+<mask id="mask1_123_1885" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="393" height="402">
+<path d="M393 0H0V401.733H393V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_123_1885)">
+<path opacity="0.5" d="M393 394.092C610.048 394.092 786 218.14 786 1.0918C786 -215.956 610.048 -391.908 393 -391.908C175.952 -391.908 0 -215.956 0 1.0918C0 218.14 175.952 394.092 393 394.092Z" fill="black"/>
+</g>
+</svg>

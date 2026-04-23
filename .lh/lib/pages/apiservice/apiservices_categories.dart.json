@@ -1,0 +1,18 @@
+{
+    "sourceFile": "lib/pages/apiservice/apiservices_categories.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1766493061409,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1766493061409,
+            "name": "Commit-0",
+            "content": "import 'dart:convert';\n\nimport 'package:casting/pages/apiservice/apiconstants.dart';\nimport 'package:casting/pages/model/intrest_category_data.dart';\nimport 'package:casting/pages/model/languages_data.dart';\nimport 'package:casting/pages/model/orgmodel/platforms_org_data.dart';\nimport 'package:http/http.dart' as http;\n\n\nclass ApiServicesCategories {\n  \n  Future<List<Intrests>> fetchIntrests() async {\n    try {\n      final response = await http.get(\n        Uri.parse('${ApiConstants.baseUrl}${ApiConstants.intrest_category}'),\n        headers: <String, String>{\n          'Content-Type': 'application/json; charset=UTF-8',\n        },\n      );\n\n      if (response.statusCode == 200) {\n        final data = json.decode(response.body);\n        print(data);\n        if (data != null && data['data'] != null) {\n          return (data['data'] as List).map((i) => Intrests.fromJson(i)).toList();\n          \n        } else {\n          throw Exception('No data received from server');\n        }\n      } else {\n        print('Server responded with status code ${response.statusCode}');\n        throw Exception('Failed to load interests');\n      }\n    } catch (e) {\n      print('Exception occurred: $e');\n      throw Exception('Failed to load interests: $e');\n    }\n  }\n\n\n\n  //Languages\n\n  Future<List<Language>> fetchLanguage() async {\n  try {\n    final response = await http.get(\n      Uri.parse('${ApiConstants.baseUrl}${ApiConstants.languages}'),\n      headers: <String, String>{\n        'Content-Type': 'application/json; charset=UTF-8',\n      },\n    );\n\n    if (response.statusCode == 200) {\n      final data = json.decode(response.body);\n      print(data);\n      if (data != null && data['data'] != null) {\n        return (data['data'] as List)\n            .map((i) => Language.fromJson(i))\n            .toList();\n      } else {\n        throw Exception('No data received from server');\n      }\n    } else {\n      print('Server responded with status code ${response.statusCode}');\n      throw Exception('Failed to load languages');\n    }\n  } catch (e) {\n    print('Exception occurred: $e');\n    throw Exception('Failed to load languages: $e');\n  }\n}\n\n\n\n//loginOrg\n  Future<List<PlatformData>> fetchPlatformsList() async {\n\n  try {\n    final response = await http.get(Uri.parse('${ApiConstants.baseUrl}${ApiConstants.platforms_category}'));\n\n    if (response.statusCode == 200) {\n      // Parse the JSON response\n      final jsonResponse = json.decode(response.body);\n       print(jsonResponse);\n      // Create PlatformsOrgData from JSON\n      PlatformsOrgData platformsData = PlatformsOrgData.fromJson(jsonResponse);\n      \n\n      // Return the list of PlatformData\n      return platformsData.data;\n    } else {\n      throw Exception('Failed to load platforms');\n    }\n  } catch (e) {\n    throw Exception('Failed to load platforms: $e');\n  }\n}\n}"
+        }
+    ]
+}

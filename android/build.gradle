@@ -1,0 +1,82 @@
+buildscript {
+    ext.kotlin_version = "2.1.0"
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.11.1'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+
+rootProject.buildDir = "../build"
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    project.evaluationDependsOn(":app")
+    tasks.withType(org.gradle.api.tasks.compile.JavaCompile).configureEach {
+        // Silence Java 8 option deprecation warnings emitted by some third-party plugins.
+        options.compilerArgs.add("-Xlint:-options")
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+
+
+
+
+// allprojects {
+//     repositories {
+//         google()
+//         mavenCentral()
+//         maven { url 'https://jitpack.io' }
+//     }
+// }
+
+// buildscript {
+//     ext.kotlin_version = "1.9.24"  // Add or update this line
+//     repositories {
+//         google()
+//         mavenCentral()
+//     }
+//     dependencies {
+//         classpath 'com.android.tools.build:gradle:8.2.0'
+//         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+//         // Other dependencies
+//     }
+// }
+
+// configurations.all {
+//     resolutionStrategy {
+//         force "org.jetbrains.kotlin:kotlin-stdlib:1.9.0"
+//         force "org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0"
+//         force "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0"
+//         force "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0"
+//         force "org.jetbrains.kotlin:kotlin-reflect:1.9.0"
+//     }
+// }
+
+
+
+// rootProject.buildDir = '../build'
+// subprojects {
+//     project.buildDir = "${rootProject.buildDir}/${project.name}"
+// }
+// subprojects {
+//     project.evaluationDependsOn(':app')
+// }
+
+// tasks.register("clean", Delete) {
+//     delete rootProject.buildDir
+// }

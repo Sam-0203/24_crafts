@@ -1,0 +1,209 @@
+import 'package:cached_network_image/cached_network_image.dart';
+import 'package:casting/pages/apiservice/apiservices_org.dart';
+import 'package:casting/pages/model/orgmodel/liked_list_data.dart';
+import 'package:casting/pages/organization/my_drawer_org.dart';
+import 'package:casting/pages/organization/profile_screen_artist.dart';
+import 'package:casting/utils/shimmer.dart';
+import 'package:casting/utils/storageUtil.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
+
+// class LikedProfilePage extends StatefulWidget {
+//   const LikedProfilePage({super.key});
+
+//   @override
+//   State<LikedProfilePage> createState() => _LikedProfilePageState();
+// }
+
+// class _LikedProfilePageState extends State<LikedProfilePage> {
+//   final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
+//   late Future<LikedListData> futureArtistList;
+
+//   @override
+//   void initState() {
+//     super.initState();
+//     futureArtistList = fetechLikedProfiles();
+//   }
+
+//   Future<LikedListData> fetechLikedProfiles() async {
+//     final orgToken = await StorageUtil.getToken('organization');
+//     final apiServices = ApiServiceOrg();
+//     return await apiServices.likedList(context, 'Token $orgToken');
+//   }
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       key: _scaffoldKey,
+//       drawer: MyDrawerOrg(
+//         scaffoldKey: _scaffoldKey,
+//       ),
+//       body: Stack(children: [
+//         // Background SVG Image covering the whole screen
+//         SvgPicture.asset(
+//           'assets/images/home_bg_org.svg', // Replace with your SVG file path
+//           fit: BoxFit.cover,
+//           height: MediaQuery.of(context).size.height / 1.9,
+//         ),
+//         Column(
+//           crossAxisAlignment: CrossAxisAlignment.start,
+//           children: [
+//             AppBar(
+//               backgroundColor:
+//                   Colors.transparent, // Transparent background for AppBar
+//               elevation: 0, // No shadow
+//               title: const Text('Liked Profiles', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),),
+//               centerTitle: false,
+//               actions: [
+//                 // IconButton(
+//                 //   onPressed: () {},
+//                 //   icon: Icon(Icons.search, color: Colors.white),
+//                 //   padding: EdgeInsets.only(right: 20),
+//                 // ),
+//               ],
+//             ),
+//             Expanded(
+//               child: FutureBuilder<LikedListData>(
+//                 future: futureArtistList,
+//                 builder: (context, snapshot) {
+//                   if (snapshot.connectionState == ConnectionState.waiting) {
+//                     return GridView.builder(
+//                       padding: const EdgeInsets.symmetric(
+//                           horizontal: 30, vertical: 10),
+//                       gridDelegate:
+//                           const SliverGridDelegateWithFixedCrossAxisCount(
+//                         crossAxisCount: 2,
+//                         crossAxisSpacing: 8,
+//                         mainAxisSpacing: 1,
+//                         childAspectRatio: 0.75,
+//                       ),
+//                       itemCount: 10,
+//                       itemBuilder: (context, index) {
+//                         return const ShimmerGridItem(); // Replace with your shimmer loading widget
+//                       },
+//                     );
+//                   } else if (snapshot.hasError) {
+//                     return Center(
+//                       child: Text('Error: ${snapshot.error}'),
+//                     );
+//                   } else if (snapshot.hasData && snapshot.data != null) {
+//                     final listResponse = snapshot.data;
+//                     if (listResponse!.data.isEmpty) {
+//                       return const Center(
+//                           child: Text(
+//                         'No liked artists available.',
+//                         style: TextStyle(fontSize: 18),
+//                       ));
+//                     } else {
+//                       return GridView.builder(
+//                         padding: const EdgeInsets.all(10),
+//                         gridDelegate:
+//                             const SliverGridDelegateWithFixedCrossAxisCount(
+//                           crossAxisCount: 3,
+//                           crossAxisSpacing: 8,
+//                           mainAxisSpacing: 7,
+//                           childAspectRatio: 0.5,
+//                         ),
+//                         itemCount: listResponse.data.length,
+//                         itemBuilder: (context, index) {
+//                           final artist = listResponse.data[index];
+
+//                           List<Interests> interestsList = artist.interests;
+
+//                           // Debugging: Print out the interests for the current artist
+//                           print(
+//                               'Artist ID: ${artist.id}, Interests: ${interestsList.map((interest) => interest.name).toList()}');
+
+//                           String interestToShow;
+
+//                           // Check if the interestsList is not null and has at least one interest
+//                           if (interestsList != null &&
+//                               interestsList.isNotEmpty) {
+//                             // Find the first valid interest name
+//                             interestToShow = interestsList
+//                                 .map((interest) => interest.name)
+//                                 .firstWhere((name) => name.isNotEmpty,
+//                                     orElse: () =>
+//                                         'No valid interests available');
+//                           } else {
+//                             interestToShow =
+//                                 'Role not mentioned'; // Fallback message if no interests
+//                           }
+
+//                           return Column(
+//                             crossAxisAlignment: CrossAxisAlignment.start,
+//                             children: [
+//                               Stack(
+//                                 children: [
+//                                   GestureDetector(
+//                                     onTap: () {
+//                                       Navigator.push(
+//                                         context,
+//                                         MaterialPageRoute(
+//                                           builder: (context) =>
+//                                               ProfileScreenArtist(
+//                                                   artistId: artist.id),
+//                                         ),
+//                                       );
+//                                     },
+//                                     child: Card(
+//                                       elevation: 2,
+//                                       shape: RoundedRectangleBorder(
+//                                         borderRadius: BorderRadius.circular(10),
+//                                       ),
+//                                       child: ClipRRect(
+//                                         borderRadius: BorderRadius.circular(
+//                                             10), // Apply the same radius here
+//                                         child: AspectRatio(
+//                                           aspectRatio:
+//                                               0.8, // Adjust this value to change the aspect ratio if needed
+//                                           child: CachedNetworkImage(
+//                                             imageUrl: artist.profilePic,
+//                                             fit: BoxFit.cover,
+//                                             placeholder: (context, url) =>
+//                                                 const ShimmerGridItem(),
+//                                             errorWidget:
+//                                                 (context, url, error) =>
+//                                                     const Icon(Icons.error),
+//                                           ),
+//                                         ),
+//                                       ),
+//                                     ),
+//                                   ),
+//                                 ],
+//                               ),
+//                               const SizedBox(height: 2),
+//                               Padding(
+//                                 padding:
+//                                     const EdgeInsets.symmetric(horizontal: 8),
+//                                 child: Text(
+//                                   '${listResponse.data[index].fullname}',
+//                                   style: const TextStyle(
+//                                       fontWeight: FontWeight.bold),
+//                                 ),
+//                               ),
+//                               Padding(
+//                                 padding:
+//                                     const EdgeInsets.symmetric(horizontal: 8),
+//                                 child: Text(
+//                                   '${interestToShow}',
+//                                   style: const TextStyle(color: Colors.grey),
+//                                 ),
+//                               ),
+//                             ],
+//                           );
+//                         },
+//                       );
+//                     }
+//                   } else {
+//                     return const Center(child: Text('No data available'));
+//                   }
+//                 },
+//               ),
+//             ),
+//           ],
+//         ),
+//       ]),
+//     );
+//   }
+// }

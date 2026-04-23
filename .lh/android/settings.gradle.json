@@ -1,0 +1,34 @@
+{
+    "sourceFile": "android/settings.gradle",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1766401064229,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766403017015,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,12 +16,12 @@\n         gradlePluginPortal()\n     }\n }\n \n-// plugins {\n-//     id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n-//     id \"com.android.application\" version \"7.4.0\" apply false\n-//     id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n-//     // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n-// }\n+plugins {\n+    id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n+    id \"com.android.application\" version \"7.4.0\" apply false\n+    id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n+    // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n+}\n \n include \":app\"\n"
+                },
+                {
+                    "date": 1766404521123,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,9 +18,9 @@\n }\n \n plugins {\n     id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n-    id \"com.android.application\" version \"7.4.0\" apply false\n+    id \"com.and.application\" version \"7.4.0\" apply false\n     id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n     // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n }\n \n"
+                },
+                {
+                    "date": 1766404634346,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,9 +18,9 @@\n }\n \n plugins {\n     id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n-    id \"com.and.application\" version \"7.4.0\" apply false\n+    id \"com.android.application\" version \"7.4.0\" apply false\n     id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n     // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n }\n \n"
+                },
+                {
+                    "date": 1766473652354,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,12 +16,12 @@\n         gradlePluginPortal()\n     }\n }\n \n-plugins {\n-    id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n-    id \"com.android.application\" version \"7.4.0\" apply false\n-    id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n-    // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n-}\n+// plugins {\n+//     id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n+//     id \"com.android.application\" version \"7.4.0\" apply false\n+//     id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n+//     // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n+// }\n \n include \":app\"\n"
+                }
+            ],
+            "date": 1766401064229,
+            "name": "Commit-0",
+            "content": "pluginManagement {\n    def flutterSdkPath = {\n        def properties = new Properties()\n        file(\"local.properties\").withInputStream { properties.load(it) }\n        def flutterSdkPath = properties.getProperty(\"flutter.sdk\")\n        assert flutterSdkPath != null, \"flutter.sdk not set in local.properties\"\n        return flutterSdkPath\n    }\n    settings.ext.flutterSdkPath = flutterSdkPath()\n\n    includeBuild(\"${settings.ext.flutterSdkPath}/packages/flutter_tools/gradle\")\n\n    repositories {\n        google()\n        mavenCentral()\n        gradlePluginPortal()\n    }\n}\n\n// plugins {\n//     id \"dev.flutter.flutter-plugin-loader\" version \"1.0.0\"\n//     id \"com.android.application\" version \"7.4.0\" apply false\n//     id \"org.jetbrains.kotlin.android\" version \"1.9.24\" apply false \n//     // id \"org.jetbrains.kotlin.android\" version \"1.7.10\" apply false\n// }\n\ninclude \":app\"\n"
+        }
+    ]
+}

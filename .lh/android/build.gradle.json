@@ -1,0 +1,46 @@
+{
+    "sourceFile": "android/build.gradle",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1766400494455,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766402837706,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,9 +12,9 @@\n         google()\n         mavenCentral()\n     }\n     dependencies {\n-        classpath 'com.android.tools.build:gradle:8.2.0'\n+        classpath 'com.android.tools.build:gradle:8.2.'\n         classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n         // Other dependencies\n     }\n }\n"
+                },
+                {
+                    "date": 1766473043413,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -12,23 +12,23 @@\n         google()\n         mavenCentral()\n     }\n     dependencies {\n-        classpath 'com.android.tools.build:gradle:8.2.'\n+        classpath 'com.android.tools.build:gradle:8.2.0'\n         classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n         // Other dependencies\n     }\n }\n \n-configurations.all {\n-    resolutionStrategy {\n-        force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n-    }\n-}\n+// configurations.all {\n+//     resolutionStrategy {\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n+//     }\n+// }\n \n \n \n rootProject.buildDir = '../build'\n"
+                },
+                {
+                    "date": 1766473358564,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,17 +18,17 @@\n         // Other dependencies\n     }\n }\n \n-// configurations.all {\n-//     resolutionStrategy {\n-//         force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n-//         force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n-//         force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n-//         force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n-//         force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n-//     }\n-// }\n+configurations.all {\n+    resolutionStrategy {\n+        force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n+        force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n+        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n+        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n+        force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n+    }\n+}\n \n \n \n rootProject.buildDir = '../build'\n"
+                },
+                {
+                    "date": 1766473364218,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,44 +1,48 @@\n-allprojects {\n-    repositories {\n-        google()\n-        mavenCentral()\n-        maven { url 'https://jitpack.io' }\n-    }\n-}\n \n-buildscript {\n-    ext.kotlin_version = \"1.9.24\"  // Add or update this line\n-    repositories {\n-        google()\n-        mavenCentral()\n-    }\n-    dependencies {\n-        classpath 'com.android.tools.build:gradle:8.2.0'\n-        classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n-        // Other dependencies\n-    }\n-}\n \n-configurations.all {\n-    resolutionStrategy {\n-        force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n-        force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n-    }\n-}\n \n \n+// allprojects {\n+//     repositories {\n+//         google()\n+//         mavenCentral()\n+//         maven { url 'https://jitpack.io' }\n+//     }\n+// }\n \n-rootProject.buildDir = '../build'\n-subprojects {\n-    project.buildDir = \"${rootProject.buildDir}/${project.name}\"\n-}\n-subprojects {\n-    project.evaluationDependsOn(':app')\n-}\n+// buildscript {\n+//     ext.kotlin_version = \"1.9.24\"  // Add or update this line\n+//     repositories {\n+//         google()\n+//         mavenCentral()\n+//     }\n+//     dependencies {\n+//         classpath 'com.android.tools.build:gradle:8.2.0'\n+//         classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n+//         // Other dependencies\n+//     }\n+// }\n \n-tasks.register(\"clean\", Delete) {\n-    delete rootProject.buildDir\n-}\n+// configurations.all {\n+//     resolutionStrategy {\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n+//         force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n+//     }\n+// }\n+\n+\n+\n+// rootProject.buildDir = '../build'\n+// subprojects {\n+//     project.buildDir = \"${rootProject.buildDir}/${project.name}\"\n+// }\n+// subprojects {\n+//     project.evaluationDependsOn(':app')\n+// }\n+\n+// tasks.register(\"clean\", Delete) {\n+//     delete rootProject.buildDir\n+// }\n"
+                },
+                {
+                    "date": 1766476292926,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,38 @@\n+buildscript {\n+    ext.kotlin_version = \"1.9.24\"\n+    repositories {\n+        google()\n+        mavenCentral()\n+    }\n+    dependencies {\n+        classpath \"com.android.tools.build:gradle:8.2.2\"\n+        classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n+    }\n+}\n \n+allprojects {\n+    repositories {\n+        google()\n+        mavenCentral()\n+        maven { url \"https://jitpack.io\" }\n+    }\n+}\n \n+rootProject.buildDir = \"../build\"\n \n+subprojects {\n+    project.buildDir = \"${rootProject.buildDir}/${project.name}\"\n+    project.evaluationDependsOn(\":app\")\n+}\n \n+tasks.register(\"clean\", Delete) {\n+    delete rootProject.buildDir\n+}\n+\n+\n+\n+\n // allprojects {\n //     repositories {\n //         google()\n //         mavenCentral()\n"
+                },
+                {
+                    "date": 1766476300779,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n buildscript {\n-    ext.kotlin_version = \"1.9.24\"\n+    ext.kotlin_version = \"1.9.22\"\n     repositories {\n         google()\n         mavenCentral()\n     }\n"
+                },
+                {
+                    "date": 1766570928288,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n buildscript {\n-    ext.kotlin_version = \"1.9.22\"\n+    ext.kotlin_version = \"2.9.22\"\n     repositories {\n         google()\n         mavenCentral()\n     }\n"
+                }
+            ],
+            "date": 1766400494454,
+            "name": "Commit-0",
+            "content": "allprojects {\n    repositories {\n        google()\n        mavenCentral()\n        maven { url 'https://jitpack.io' }\n    }\n}\n\nbuildscript {\n    ext.kotlin_version = \"1.9.24\"  // Add or update this line\n    repositories {\n        google()\n        mavenCentral()\n    }\n    dependencies {\n        classpath 'com.android.tools.build:gradle:8.2.0'\n        classpath \"org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version\"\n        // Other dependencies\n    }\n}\n\nconfigurations.all {\n    resolutionStrategy {\n        force \"org.jetbrains.kotlin:kotlin-stdlib:1.9.0\"\n        force \"org.jetbrains.kotlin:kotlin-stdlib-common:1.9.0\"\n        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0\"\n        force \"org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0\"\n        force \"org.jetbrains.kotlin:kotlin-reflect:1.9.0\"\n    }\n}\n\n\n\nrootProject.buildDir = '../build'\nsubprojects {\n    project.buildDir = \"${rootProject.buildDir}/${project.name}\"\n}\nsubprojects {\n    project.evaluationDependsOn(':app')\n}\n\ntasks.register(\"clean\", Delete) {\n    delete rootProject.buildDir\n}\n"
+        }
+    ]
+}

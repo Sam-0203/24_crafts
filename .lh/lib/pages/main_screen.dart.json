@@ -1,0 +1,70 @@
+{
+    "sourceFile": "lib/pages/main_screen.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 13,
+            "patches": [
+                {
+                    "date": 1766897272271,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766897279593,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,27 +1,28 @@\n import 'package:casting/pages/errorhanling/connectivity_baseWidget.dart';\n import 'package:casting/pages/user_selection_screen.dart';\n import 'package:flutter/material.dart';\n \n-void main() {\n-  runApp(const MyApp());\n-}\n+// void main() {\n+//   runApp(const MyApp());\n+// }\n \n-class MyApp extends StatelessWidget {\n-  const MyApp({super.key});\n+// class MyApp extends StatelessWidget {\n+//   const MyApp({super.key});\n \n-  @override\n-  Widget build(BuildContext context) {\n-    return MaterialApp(\n-      debugShowCheckedModeBanner: false,\n-      theme: ThemeData(\n-        useMaterial3: true,\n-        colorScheme: ColorScheme.fromSeed(\n-          seedColor: const Color.fromARGB(255, 253, 252, 253),\n-        ),\n-      ),\n-      home: const ConnectivityBaseWidget(\n\\ No newline at end of file\n-        child: UserSelctionScreen(),\n-      ),\n-    );\n-  }\n-}\n+//   // This widget is the root of your application.\n+//   @override\n+//   Widget build(BuildContext context) {\n+//     return MaterialApp(\n+//       debugShowCheckedModeBanner: false,\n+//       theme: ThemeData(\n+//         colorScheme: ColorScheme.fromSeed(\n+//             seedColor: const Color.fromARGB(255, 253, 252, 253)),\n+//         useMaterial3: true,\n+//       ),\n+//       home: const ConnectivityBaseWidget(\n+//         child: UserSelctionScreen(),\n+//       ),\n+//       // home: const UserSelctionScreen()\n+//     );\n+//   }\n+// }\n"
+                },
+                {
+                    "date": 1766913535617,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,15 +1,40 @@\n import 'package:casting/pages/errorhanling/connectivity_baseWidget.dart';\n import 'package:casting/pages/user_selection_screen.dart';\n import 'package:flutter/material.dart';\n \n+\n // void main() {\n //   runApp(const MyApp());\n // }\n \n // class MyApp extends StatelessWidget {\n //   const MyApp({super.key});\n \n+//   @override\n+//   Widget build(BuildContext context) {\n+//     return MaterialApp(\n+//       debugShowCheckedModeBanner: false,\n+//       theme: ThemeData(\n+//         useMaterial3: true,\n+//         colorScheme: ColorScheme.fromSeed(\n+//           seedColor: const Color.fromARGB(255, 253, 252, 253),\n+//         ),\n+//       ),\n+//       home: const ConnectivityBaseWidget(\n+//         child: UserSelctionScreen(),\n+//       ),\n+//     );\n+//   }\n+// }\n+\n+// void main() {\n+//   runApp(const MyApp());\n+// }\n+\n+// class MyApp extends StatelessWidget {\n+//   const MyApp({super.key});\n+\n //   // This widget is the root of your application.\n //   @override\n //   Widget build(BuildContext context) {\n //     return MaterialApp(\n"
+                },
+                {
+                    "date": 1766913560384,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,31 +2,31 @@\n import 'package:casting/pages/user_selection_screen.dart';\n import 'package:flutter/material.dart';\n \n \n-// void main() {\n-//   runApp(const MyApp());\n-// }\n+void main() {\n+  runApp(const MyApp());\n+}\n \n-// class MyApp extends StatelessWidget {\n-//   const MyApp({super.key});\n+class MyApp extends StatelessWidget {\n+  const MyApp({super.key});\n \n-//   @override\n-//   Widget build(BuildContext context) {\n-//     return MaterialApp(\n-//       debugShowCheckedModeBanner: false,\n-//       theme: ThemeData(\n-//         useMaterial3: true,\n-//         colorScheme: ColorScheme.fromSeed(\n-//           seedColor: const Color.fromARGB(255, 253, 252, 253),\n-//         ),\n-//       ),\n-//       home: const ConnectivityBaseWidget(\n-//         child: UserSelctionScreen(),\n-//       ),\n-//     );\n-//   }\n-// }\n+  @override\n+  Widget build(BuildContext context) {\n+    return MaterialApp(\n+      debugShowCheckedModeBanner: false,\n+      theme: ThemeData(\n+        useMaterial3: true,\n+        colorScheme: ColorScheme.fromSeed(\n+          seedColor: const Color.fromARGB(255, 253, 252, 253),\n+        ),\n+      ),\n+      home: const ConnectivityBaseWidget(\n+        child: UserSelctionScreen(),\n+      ),\n+    );\n+  }\n+}\n \n // void main() {\n //   runApp(const MyApp());\n // }\n"
+                },
+                {
+                    "date": 1766914629782,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,12 +2,8 @@\n import 'package:casting/pages/user_selection_screen.dart';\n import 'package:flutter/material.dart';\n \n \n-void main() {\n-  runApp(const MyApp());\n-}\n-\n class MyApp extends StatelessWidget {\n   const MyApp({super.key});\n \n   @override\n"
+                },
+                {
+                    "date": 1766914778180,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n       home: const ConnectivityBaseWidget(\n-        child: UserSelctionScreen(),\n+        child: Sp(),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766914783528,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n       home: const ConnectivityBaseWidget(\n-        child: Sp(),\n+        child: Splash(),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766914788928,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n       home: const ConnectivityBaseWidget(\n-        child: Splash(),\n+        child: (),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766914827690,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n       home: const ConnectivityBaseWidget(\n-        child: (),\n+        child: Spla(),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766914890412,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n       home: const ConnectivityBaseWidget(\n-        child: Spla(),\n+        child: Splash(),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766914932967,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,9 +16,9 @@\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n       home: const ConnectivityBaseWidget(\n-        child: Splash(),\n+        child: SplashScreen(),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766914946451,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n import 'package:casting/pages/errorhanling/connectivity_baseWidget.dart';\n+import 'package:casting/pages/splash_screen.dart';\n import 'package:casting/pages/user_selection_screen.dart';\n import 'package:flutter/material.dart';\n \n \n@@ -15,9 +16,9 @@\n         colorScheme: ColorScheme.fromSeed(\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n-      home: const ConnectivityBaseWidget(\n+      home:  ConnectivityBaseWidget(\n         child: SplashScreen(),\n       ),\n     );\n   }\n"
+                },
+                {
+                    "date": 1766914953646,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,10 +16,10 @@\n         colorScheme: ColorScheme.fromSeed(\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n-      home:  ConnectivityBaseWidget(\n-        child: SplashScreen(),\n+      home: const ConnectivityBaseWidget(\n+        child: const SplashScreen(),\n       ),\n     );\n   }\n }\n"
+                },
+                {
+                    "date": 1766915018174,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -16,10 +16,10 @@\n         colorScheme: ColorScheme.fromSeed(\n           seedColor: const Color.fromARGB(255, 253, 252, 253),\n         ),\n       ),\n-      home: const ConnectivityBaseWidget(\n-        child: const SplashScreen(),\n+      home:  ConnectivityBaseWidget(\n+        child: SplashScreen(),\n       ),\n     );\n   }\n }\n"
+                }
+            ],
+            "date": 1766897272271,
+            "name": "Commit-0",
+            "content": "import 'package:casting/pages/errorhanling/connectivity_baseWidget.dart';\nimport 'package:casting/pages/user_selection_screen.dart';\nimport 'package:flutter/material.dart';\n\nvoid main() {\n  runApp(const MyApp());\n}\n\nclass MyApp extends StatelessWidget {\n  const MyApp({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return MaterialApp(\n      debugShowCheckedModeBanner: false,\n      theme: ThemeData(\n        useMaterial3: true,\n        colorScheme: ColorScheme.fromSeed(\n          seedColor: const Color.fromARGB(255, 253, 252, 253),\n        ),\n      ),\n      home: const ConnectivityBaseWidget(\n        child: UserSelctionScreen(),\n      ),\n    );\n  }\n}"
+        }
+    ]
+}

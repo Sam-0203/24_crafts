@@ -1,0 +1,30 @@
+{
+    "sourceFile": "lib/pages/errorhanling/InternetService.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1766896559695,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766896567171,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n+import 'package:connectivity_plus/connectivity_plus.dart';\n+\n class InternetService {\n   // Singleton\n   InternetService._internal();\n   static final InternetService _instance = InternetService._internal();\n"
+                },
+                {
+                    "date": 1766896579854,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n+import 'dart:async';\n+\n import 'package:connectivity_plus/connectivity_plus.dart';\n \n class InternetService {\n   // Singleton\n"
+                },
+                {
+                    "date": 1767788978240,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,10 +8,9 @@\n   static final InternetService _instance = InternetService._internal();\n   factory InternetService() => _instance;\n \n   final Connectivity _connectivity = Connectivity();\n-  final StreamController<bool> _controller =\n-      StreamController<bool>.broadcast();\n+  final StreamController<bool> _controller = StreamController<bool>.broadcast();\n \n   Stream<bool> get connectionStream => _controller.stream;\n \n   void initialize() {\n@@ -23,5 +22,5 @@\n \n   void dispose() {\n     _controller.close();\n   }\n-}\n\\ No newline at end of file\n+}\n"
+                }
+            ],
+            "date": 1766896559695,
+            "name": "Commit-0",
+            "content": "class InternetService {\n  // Singleton\n  InternetService._internal();\n  static final InternetService _instance = InternetService._internal();\n  factory InternetService() => _instance;\n\n  final Connectivity _connectivity = Connectivity();\n  final StreamController<bool> _controller =\n      StreamController<bool>.broadcast();\n\n  Stream<bool> get connectionStream => _controller.stream;\n\n  void initialize() {\n    _connectivity.onConnectivityChanged.listen((result) {\n      final isConnected = result != ConnectivityResult.none;\n      _controller.add(isConnected);\n    });\n  }\n\n  void dispose() {\n    _controller.close();\n  }\n}"
+        }
+    ]
+}

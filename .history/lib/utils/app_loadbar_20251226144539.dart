@@ -1,0 +1,29 @@
+class AppLoadbar extends StatelessWidget {
+  final double strokeWidth;
+  final Color backgroundColor;
+  final Color? color;
+  final double size;
+
+  const AppProgress({
+    super.key,
+    this.strokeWidth = 8.0,
+    this.backgroundColor = Colors.amber,
+    this.color,
+    this.size = 40,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: SizedBox(
+        height: size,
+        width: size,
+        child: CircularProgressIndicator(
+          strokeWidth: strokeWidth,
+          backgroundColor: backgroundColor,
+          color: color,
+        ),
+      ),
+    );
+  }
+}

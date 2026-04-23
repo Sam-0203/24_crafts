@@ -1,0 +1,46 @@
+{
+    "sourceFile": "lib/utils/app_loadbar.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1766740532382,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766740539862,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,5 @@\n-class AppProgress extends StatelessWidget {\n+class AppLoadbar extends StatelessWidget {\n   final double strokeWidth;\n   final Color backgroundColor;\n   final Color? color;\n   final double size;\n"
+                },
+                {
+                    "date": 1766740553069,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,6 @@\n+import 'package:flutter/material.dart';\n+\n class AppLoadbar extends StatelessWidget {\n   final double strokeWidth;\n   final Color backgroundColor;\n   final Color? color;\n"
+                },
+                {
+                    "date": 1766740562188,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import 'package:flutter/material.dart';\n \n class AppLoadbar extends StatelessWidget {\n-  final double strokeWidth;\n+  late final double strokeWidth;\n   final Color backgroundColor;\n   final Color? color;\n   final double size;\n \n"
+                },
+                {
+                    "date": 1766740567895,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n import 'package:flutter/material.dart';\n \n class AppLoadbar extends StatelessWidget {\n   late final double strokeWidth;\n-  final Color backgroundColor;\n+  late final Color backgroundColor;\n   final Color? color;\n   final double size;\n \n   const AppProgress({\n"
+                },
+                {
+                    "date": 1766740576543,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,10 +2,10 @@\n \n class AppLoadbar extends StatelessWidget {\n   late final double strokeWidth;\n   late final Color backgroundColor;\n-  final Color? color;\n-  final double size;\n+  late final Color? color;\n+  late final double size;\n \n   const AppProgress({\n     super.key,\n     this.strokeWidth = 8.0,\n"
+                },
+                {
+                    "date": 1766740586284,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n   late final Color backgroundColor;\n   late final Color? color;\n   late final double size;\n \n-  const AppProgress({\n+  const AppLoadbar({\n     super.key,\n     this.strokeWidth = 8.0,\n     this.backgroundColor = Colors.amber,\n     this.color,\n"
+                },
+                {
+                    "date": 1766740592734,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,10 +1,10 @@\n import 'package:flutter/material.dart';\n \n class AppLoadbar extends StatelessWidget {\n-  late final double strokeWidth;\n-  late final Color backgroundColor;\n-  late final Color? color;\n+   final double strokeWidth;\n+   final Color backgroundColor;\n+   final Color? color;\n   late final double size;\n \n   const AppLoadbar({\n     super.key,\n"
+                }
+            ],
+            "date": 1766740532382,
+            "name": "Commit-0",
+            "content": "class AppProgress extends StatelessWidget {\n  final double strokeWidth;\n  final Color backgroundColor;\n  final Color? color;\n  final double size;\n\n  const AppProgress({\n    super.key,\n    this.strokeWidth = 8.0,\n    this.backgroundColor = Colors.amber,\n    this.color,\n    this.size = 40,\n  });\n\n  @override\n  Widget build(BuildContext context) {\n    return Center(\n      child: SizedBox(\n        height: size,\n        width: size,\n        child: CircularProgressIndicator(\n          strokeWidth: strokeWidth,\n          backgroundColor: backgroundColor,\n          color: color,\n        ),\n      ),\n    );\n  }\n}\n"
+        }
+    ]
+}

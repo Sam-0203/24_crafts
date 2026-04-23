@@ -1,0 +1,102 @@
+Project Details: casting (Flutter)
+
+1) Project Overview
+- Project name (package): casting
+- App branding shown in platform configs: 24 Crafts
+- Project type: Cross-platform Flutter application
+- Goal (from app flow and strings): Connect artists/talent with organizations/production teams for casting opportunities
+
+2) Tech Stack
+- Framework: Flutter (Material 3 enabled)
+- Language: Dart (SDK constraint: >=3.3.4 <4.0.0)
+- State management: Provider + ChangeNotifier
+- Networking: http package with service classes
+- Local storage: shared_preferences
+- Media/UI libraries: video_player/chewie, flutter_svg, cached_network_image, shimmer, webview_flutter, smooth_page_indicator
+
+3) Main App Flow
+- Entry: lib/main.dart
+- Initial screen: Splash video (assets/videos/splashs.mp4)
+- Startup logic:
+  - Initializes internet monitoring
+  - Checks onboarding completion (shared_preferences key: onboarding_done)
+  - Checks saved tokens for two user types: artist and organization
+  - Redirects based on registration status
+- High-level navigation:
+  Splash -> Onboarding (first time) -> User Selection -> Login/Signup -> Profile Completion -> Home
+
+4) User Roles and Core Modules
+- Artist side: lib/pages/artistscreens/
+  - Login/profile setup
+  - Home feed and post details
+  - Album/video management
+  - Notifications, stats, settings
+- Organization side: lib/pages/organization/
+  - Account creation/login
+  - Profile setup/update
+  - Artist discovery + filters
+  - Create posts, like/unlike profiles
+  - Notifications, settings
+
+5) Backend/API Integration
+- API constants path: lib/pages/apiservice/apiconstants.dart
+- Configured base URL: http://13.234.48.153/api
+- API services:
+  - apiservices_artist.dart
+  - apiservices_org.dart
+  - apiservices_categories.dart
+- Backend domains covered by endpoints:
+  - Auth/login/OTP
+  - Artist profile, albums, videos, applications, notifications
+  - Organization profile, artist listing, posts, likes, messaging, notifications
+  - Core data (interests, languages, platforms, about/privacy/terms)
+
+6) Code Organization
+- lib/main.dart: app entry and top-level MaterialApp
+- lib/pages/: UI screens + API service layer + model classes + connectivity handling
+- lib/viewmodel/: ChangeNotifier view models
+- lib/repository/: repository abstraction for core settings pages
+- lib/utils/: app constants, storage utilities, onboarding and helper utilities
+- lib/widgets/: reusable UI widgets
+
+7) Assets
+- assets/images/: onboarding and screen visuals
+- assets/icons/: SVG icons
+- assets/videos/: splash video asset
+
+8) Platform Support and Config
+- Platform folders present: android, ios, web, macos, windows, linux
+- Android (android/app/build.gradle):
+  - compileSdk 36, targetSdk 36, minSdk 24
+  - applicationId: com.teja.app24crafts
+  - Java/Kotlin target: 11
+  - Google + Facebook auth SDK dependencies configured
+- iOS (ios/Runner/Info.plist):
+  - Display name: 24 Crafts
+  - Google Sign-In URL scheme configured
+  - Camera and photo library usage descriptions configured
+
+9) Project Size Snapshot
+- Total Dart files in lib/: 87
+- pages module split (file counts):
+  - artistscreens: 14
+  - organization: 15
+  - model: 29
+  - apiservice: 4
+  - errorhanling: 3
+
+10) Dependencies (selected)
+- provider, http, shared_preferences, connectivity_plus
+- google_sign_in, flutter_pdfview, webview_flutter
+- image_picker, file_picker, permission_handler
+- video_compress, chewie, cached_network_image, shimmer
+
+11) Basic Run Commands
+- Install dependencies: flutter pub get
+- Run app: flutter run
+- Analyze: flutter analyze
+- Test: flutter test
+
+12) Notes
+- README.md is still default Flutter template and does not describe this app's real scope.
+- Active source structure indicates a production-oriented casting marketplace app with separate artist and organization workflows.

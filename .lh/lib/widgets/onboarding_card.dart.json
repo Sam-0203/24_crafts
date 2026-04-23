@@ -1,0 +1,22 @@
+{
+    "sourceFile": "lib/widgets/onboarding_card.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1766493026940,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1767789433422,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,7 @@\n import 'package:flutter/material.dart';\n import 'package:flutter_svg/flutter_svg.dart';\n \n-\n class OnBoardingCard extends StatelessWidget {\n   final String image, title, description;\n \n   const OnBoardingCard({\n@@ -15,9 +14,10 @@\n   @override\n   Widget build(BuildContext context) {\n     return Center(\n       child: Column(\n-        mainAxisAlignment: MainAxisAlignment.center, // Center content vertically\n+        mainAxisAlignment:\n+            MainAxisAlignment.center, // Center content vertically\n         children: [\n           Padding(\n             padding: const EdgeInsets.all(20.0),\n             child: SvgPicture.asset(\n@@ -35,9 +35,10 @@\n               fontWeight: FontWeight.bold,\n             ),\n           ),\n           Padding(\n-            padding: const EdgeInsets.symmetric(horizontal: 25.0, vertical: 10.0),\n+            padding:\n+                const EdgeInsets.symmetric(horizontal: 25.0, vertical: 10.0),\n             child: Text(\n               description,\n               textAlign: TextAlign.center,\n               style: TextStyle(\n@@ -51,5 +52,4 @@\n       ),\n     );\n   }\n }\n-\n"
+                }
+            ],
+            "date": 1766493026940,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\nimport 'package:flutter_svg/flutter_svg.dart';\n\n\nclass OnBoardingCard extends StatelessWidget {\n  final String image, title, description;\n\n  const OnBoardingCard({\n    super.key,\n    required this.image,\n    required this.title,\n    required this.description,\n  });\n\n  @override\n  Widget build(BuildContext context) {\n    return Center(\n      child: Column(\n        mainAxisAlignment: MainAxisAlignment.center, // Center content vertically\n        children: [\n          Padding(\n            padding: const EdgeInsets.all(20.0),\n            child: SvgPicture.asset(\n              image,\n              height: MediaQuery.of(context).size.height * 0.35,\n            ),\n          ),\n          SizedBox(height: 30),\n          Text(\n            title,\n            textAlign: TextAlign.center,\n            style: TextStyle(\n              color: Colors.black,\n              fontSize: 22,\n              fontWeight: FontWeight.bold,\n            ),\n          ),\n          Padding(\n            padding: const EdgeInsets.symmetric(horizontal: 25.0, vertical: 10.0),\n            child: Text(\n              description,\n              textAlign: TextAlign.center,\n              style: TextStyle(\n                color: Colors.black,\n                fontSize: 15,\n                fontWeight: FontWeight.w300,\n              ),\n            ),\n          ),\n        ],\n      ),\n    );\n  }\n}\n\n"
+        }
+    ]
+}

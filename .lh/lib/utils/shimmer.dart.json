@@ -1,0 +1,18 @@
+{
+    "sourceFile": "lib/utils/shimmer.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1767789410589,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1767789410589,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\nimport 'package:shimmer/shimmer.dart';\n\nclass ShimmerGridItem extends StatelessWidget {\n  const ShimmerGridItem({Key? key}) : super(key: key);\n\n  @override\n  Widget build(BuildContext context) {\n    return Shimmer.fromColors(\n      baseColor: Colors.grey[300]!,\n      highlightColor: Colors.grey[100]!,\n      child: Card(\n        elevation: 5,\n        shape: RoundedRectangleBorder(\n          borderRadius: BorderRadius.circular(10),\n        ),\n        child: ClipRRect(\n          borderRadius: BorderRadius.circular(10),\n          child: Container(\n            color: Colors.white,\n          ),\n        ),\n      ),\n    );\n  }\n}\n"
+        }
+    ]
+}

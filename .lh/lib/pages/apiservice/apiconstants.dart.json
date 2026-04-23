@@ -1,0 +1,110 @@
+{
+    "sourceFile": "lib/pages/apiservice/apiconstants.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 23,
+            "patches": [
+                {
+                    "date": 1766397412144,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1767341658961,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n class ApiConstants {\n   \n-  // static const String baseUrl = \"http://192.168.0.85:8005/api\";\n+  static const String baseUrl = \"http://15.207.115.2/\n+ \";\n   \n   // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n"
+                },
+                {
+                    "date": 1767341667164,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,7 @@\n class ApiConstants {\n   \n-  static const String baseUrl = \"http://15.207.115.2/\n- \";\n+  static const String baseUrl = \"http://15.207.115.2/\";\n   \n   // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n"
+                },
+                {
+                    "date": 1767346663395,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n class ApiConstants {\n   \n-  static const String baseUrl = \"http://15.207.115.2/\";\n+  static const String baseUrl = \"http://15.207.115.2/api/\";\n   \n   // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n"
+                },
+                {
+                    "date": 1767347118922,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n class ApiConstants {\n   \n-  static const String baseUrl = \"http://15.207.115.2/api/\";\n+  static const String baseUrl = \"http://15.207.115.2/api\";\n   \n   // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n"
+                },
+                {
+                    "date": 1767603939435,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,9 +18,9 @@\n   static const String org_post_detailed = '/artists/post_detailed/';\n   static const String artist_connect_org = '/artists/connect/';\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n-  static const String album_delete = \"/artists/delete-album/\";\n+  static const String album_delete = \"albums/remove/\";\n   static const String delete_video = \"/artists/delete-video/\";\n   static const String logout = '/artists/logout/';\n \n \n"
+                },
+                {
+                    "date": 1767603955070,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n   static const String artist_connect_org = '/artists/connect/';\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n   static const String album_delete = \"albums/remove/\";\n-  static const String delete_video = \"/artists/delete-video/\";\n+  static const String delete_video = \"videos/remove/\";\n   static const String logout = '/artists/logout/';\n \n \n \n"
+                },
+                {
+                    "date": 1767606088063,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,9 +18,9 @@\n   static const String org_post_detailed = '/artists/post_detailed/';\n   static const String artist_connect_org = '/artists/connect/';\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n-  static const String album_delete = \"albums/remove/\";\n+  static const String album_delete = \"/albums/remove/\";\n   static const String delete_video = \"videos/remove/\";\n   static const String logout = '/artists/logout/';\n \n \n"
+                },
+                {
+                    "date": 1767611762575,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -18,10 +18,10 @@\n   static const String org_post_detailed = '/artists/post_detailed/';\n   static const String artist_connect_org = '/artists/connect/';\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n-  static const String album_delete = \"/albums/remove/\";\n-  static const String delete_video = \"videos/remove/\";\n+  static const String album_delete = \"/artists/albums/remove/\";\n+  static const String delete_video = \"/videos/remove/\";\n   static const String logout = '/artists/logout/';\n \n \n \n"
+                },
+                {
+                    "date": 1767611786859,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -20,9 +20,9 @@\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n   static const String album_delete = \"/artists/albums/remove/\";\n   static const String delete_video = \"/videos/remove/\";\n-  static const String logout = '/artists/logout/';\n+  static const String logout = '/artists//artists/logout/';\n \n \n \n   //Organization\n"
+                },
+                {
+                    "date": 1767611793025,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,10 +19,10 @@\n   static const String artist_connect_org = '/artists/connect/';\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n   static const String album_delete = \"/artists/albums/remove/\";\n-  static const String delete_video = \"/videos/remove/\";\n-  static const String logout = '/artists//artists/logout/';\n+  static const String delete_video = \"/artists//videos/remove/\";\n+  static const String logout = '/artists/logout/';\n \n \n \n   //Organization\n"
+                },
+                {
+                    "date": 1767614881281,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -19,9 +19,9 @@\n   static const String artist_connect_org = '/artists/connect/';\n   static const String artist_notification = '/artists/notifications/';\n   static const String applied_count = \"/artists/applied_count/\";\n   static const String album_delete = \"/artists/albums/remove/\";\n-  static const String delete_video = \"/artists//videos/remove/\";\n+  static const String delete_video = \"/artists/videos/remove/\";\n   static const String logout = '/artists/logout/';\n \n \n \n"
+                },
+                {
+                    "date": 1768549144745,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/login/';\n+  static const \n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n   static const String get_album = '/artists/albums/';\n"
+                },
+                {
+                    "date": 1768549153712,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/login/';\n-  static const \n+  static const String verifyOTP\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n   static const String get_album = '/artists/albums/';\n"
+                },
+                {
+                    "date": 1768549160597,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/login/';\n-  static const String verifyOTP\n+  static const String verifyOTP = '/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n   static const String get_album = '/artists/albums/';\n"
+                },
+                {
+                    "date": 1768559504065,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -27,9 +27,9 @@\n \n \n   //Organization\n   static const String create_acc_org = '/organizations/create_account/';\n-  static const String login_org = '/core/login/';\n+  static const String login_org = '/core/send-otp/';\n   static const String register_org = '/organizations/register_profile/';\n   static const String get_org_profile = '/organizations/profile_me/';\n   static const String update_org_profile = '/organizations/update/';\n   static const String artist_list = '/organizations/list_artist/';\n"
+                },
+                {
+                    "date": 1768559539208,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -27,9 +27,9 @@\n \n \n   //Organization\n   static const String create_acc_org = '/organizations/create_account/';\n-  static const String login_org = '/core/send-otp/';\n+  static const String login_org = '/core/login/';\n   static const String register_org = '/organizations/register_profile/';\n   static const String get_org_profile = '/organizations/profile_me/';\n   static const String update_org_profile = '/organizations/update/';\n   static const String artist_list = '/organizations/list_artist/';\n"
+                },
+                {
+                    "date": 1768559579454,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n   // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n-  static const String aLogin = '/core/login/';\n+  static const String aLogin = '/core/send-otp/';\n   static const String verifyOTP = '/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n"
+                },
+                {
+                    "date": 1768560418071,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/send-otp/';\n-  static const String verifyOTP = '/verify-otp/';\n+  static const String verifyOTP = 'core/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n   static const String get_album = '/artists/albums/';\n"
+                },
+                {
+                    "date": 1768560431436,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/send-otp/';\n-  static const String verifyOTP = 'core/verify-otp/';\n+  static const String verifyOTP = '/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n   static const String get_album = '/artists/albums/';\n"
+                },
+                {
+                    "date": 1768560662737,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/send-otp/';\n-  static const String verifyOTP = '/verify-otp/';\n+  static const String verifyOTP = '/core/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n   static const String get_album = '/artists/albums/';\n"
+                },
+                {
+                    "date": 1768567180746,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,8 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/send-otp/';\n+  static const String aLogin = '/core/send-otp/';\n   static const String verifyOTP = '/core/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n"
+                },
+                {
+                    "date": 1768567187250,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,9 +6,9 @@\n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n   static const String aLogin = '/core/send-otp/';\n-  static const String aLogin = '/core/send-otp/';\n+  static const String sendOTP = '/core/send-otp/';\n   static const String verifyOTP = '/core/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n   static const String upadate_profile = '/artists/update_artist/';\n"
+                },
+                {
+                    "date": 1768567197088,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,9 +5,9 @@\n   // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n   // static const String baseUrl = \"http://13.233.62.50/api/\";\n \n   //Artists\n-  static const String aLogin = '/core/send-otp/';\n+  static const String aLogin = '/core/login/';\n   static const String sendOTP = '/core/send-otp/';\n   static const String verifyOTP = '/core/verify-otp/';\n   static const String create_artist = '/artists/register_Profile/';\n   static const String get_profile_artist = '/artists/profile_me/';\n"
+                }
+            ],
+            "date": 1766397412144,
+            "name": "Commit-0",
+            "content": "class ApiConstants {\n  \n  // static const String baseUrl = \"http://192.168.0.85:8005/api\";\n  \n  // static const String baseUrl = \"http://192.168.1.6:8005/api\"; \n  // static const String baseUrl = \"http://13.233.62.50/api/\";\n\n  //Artists\n  static const String aLogin = '/core/login/';\n  static const String create_artist = '/artists/register_Profile/';\n  static const String get_profile_artist = '/artists/profile_me/';\n  static const String upadate_profile = '/artists/update_artist/';\n  static const String get_album = '/artists/albums/';\n  static const String add_album = '/artists/albums/add/';\n  static const String get_video = '/artists/videos/';\n  static const String add_videos = '/artists/videos/add/';\n  static const String get_org_post_list = '/artists/post_list/';\n  static const String org_post_detailed = '/artists/post_detailed/';\n  static const String artist_connect_org = '/artists/connect/';\n  static const String artist_notification = '/artists/notifications/';\n  static const String applied_count = \"/artists/applied_count/\";\n  static const String album_delete = \"/artists/delete-album/\";\n  static const String delete_video = \"/artists/delete-video/\";\n  static const String logout = '/artists/logout/';\n\n\n\n  //Organization\n  static const String create_acc_org = '/organizations/create_account/';\n  static const String login_org = '/core/login/';\n  static const String register_org = '/organizations/register_profile/';\n  static const String get_org_profile = '/organizations/profile_me/';\n  static const String update_org_profile = '/organizations/update/';\n  static const String artist_list = '/organizations/list_artist/';\n  static const String create_post = '/organizations/posts/create/';\n  static const String like_unlike_profile = '/organizations/like_unlike/';\n  static const String liked_list = '/organizations/liked_artists/';\n  static const String artist_detiled_profie = '/organizations/view_artist_profile/';\n  static const String org_artist_getalbum = '/organizations/albums/';\n  static const String org_artist_getvideos = '/organizations/videos/';\n  static const String org_message_to_artist = '/organizations/send_message/';\n  static const String org_notification = '/organizations/notifications/';\n  static const String org_logout = '/organizations/logout/';\n  \n  //categories\n  static const String intrest_category = '/core/interests/';\n  static const String languages = '/core/languages/';\n  static const String platforms_category = '/core/platforms/';\n}\n"
+        }
+    ]
+}

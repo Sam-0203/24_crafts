@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">
+		Casting
+	</string>
+	<string name="facebook_app_id">
+		3808982122664702
+	</string>
+	<string name="fb_login_protocol_scheme">
+		fb3808982122664702
+	</string>
+	<string name="facebook_client_token">
+		76cf185ed954317f99ef68601b9f98ba
+	</string>
+
+</resources>

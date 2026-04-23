@@ -1,0 +1,26 @@
+{
+    "sourceFile": "android/gradle/wrapper/gradle-wrapper.properties",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1766399560099,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766473590201,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n distributionBase=GRADLE_USER_HOME\n distributionPath=wrapper/dists\n-# distributionUrl=https\\://services.gradle.org/distributions/gradle-7.6.3-bin.zip\n-distributionUrl=https\\://services.gradle.org/distributions/gradle-8.3-all.zip\n+distributionUrl=https\\://services.gradle.org/distributions/gradle-8.2-bin.zip\n networkTimeout=10000\n+validateDistributionUrl=true\n zipStoreBase=GRADLE_USER_HOME\n zipStorePath=wrapper/dists\n"
+                },
+                {
+                    "date": 1766485841298,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -4,4 +4,6 @@\n networkTimeout=10000\n validateDistributionUrl=true\n zipStoreBase=GRADLE_USER_HOME\n zipStorePath=wrapper/dists\n+org.gradle.java.home=/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home\n+\n"
+                }
+            ],
+            "date": 1766399560099,
+            "name": "Commit-0",
+            "content": "distributionBase=GRADLE_USER_HOME\ndistributionPath=wrapper/dists\n# distributionUrl=https\\://services.gradle.org/distributions/gradle-7.6.3-bin.zip\ndistributionUrl=https\\://services.gradle.org/distributions/gradle-8.3-all.zip\nnetworkTimeout=10000\nzipStoreBase=GRADLE_USER_HOME\nzipStorePath=wrapper/dists\n"
+        }
+    ]
+}

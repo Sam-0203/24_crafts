@@ -1,0 +1,18 @@
+{
+    "sourceFile": "lib/pages/artistscreens/settings.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1767788949773,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1767788949773,
+            "name": "Commit-0",
+            "content": "import 'package:casting/pages/artistscreens/my_drawer_artist.dart';\nimport 'package:flutter/material.dart';\nimport 'package:flutter_svg/flutter_svg.dart';\n\nclass Settings extends StatelessWidget {\n  const Settings({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();\n    return Scaffold(\n      key: _scaffoldKey,\n      drawer: MyDrawerArtist(), // Your custom drawer widget\n      body: Stack(\n        children: [\n          // Background image at the bottom\n          Positioned(\n            bottom: 0,\n            right: 0,\n            left: 0,\n            child: SvgPicture.asset(\n              'assets/images/setting_bg.svg',\n              fit: BoxFit.fitWidth,\n            ),\n          ),\n\n          // Main content\n          SafeArea(\n            child: Column(\n              children: [\n                // Custom title header\n                Padding(\n                  padding: const EdgeInsets.only(left: 12.0, top: 8.0),\n                  child: Row(\n                    children: [\n                      // Hamburger menu button to open drawer\n                      IconButton(\n                        icon: const Icon(Icons.menu),\n                        onPressed: () {\n                          _scaffoldKey.currentState\n                              ?.openDrawer(); // Open drawer when the menu icon is pressed\n                        },\n                      ),\n                      const SizedBox(width: 4),\n                      const Text(\n                        'Settings',\n                        style: TextStyle(\n                          fontSize: 16,\n                          fontWeight: FontWeight.bold,\n                          color: Colors.black,\n                        ),\n                      ),\n                    ],\n                  ),\n                ),\n\n                // Settings options\n                Padding(\n                  padding: const EdgeInsets.fromLTRB(24, 24, 20, 0),\n                  child: Column(\n                    crossAxisAlignment: CrossAxisAlignment.start,\n                    children: [\n                      _buildTextWithLine('Privacy & Policies'),\n                      const SizedBox(height: 20),\n                      _buildTextWithLine('Terms & Conditions'),\n                      const SizedBox(height: 20),\n                      _buildTextWithLine('Help & Feedback'),\n                    ],\n                  ),\n                ),\n              ],\n            ),\n          ),\n        ],\n      ),\n    );\n  }\n\n  // Helper method to create Text with line below\n  Widget _buildTextWithLine(String text) {\n    return Container(\n      margin: const EdgeInsets.only(bottom: 8.0),\n      child: Column(\n        crossAxisAlignment: CrossAxisAlignment.start,\n        children: [\n          Text(\n            text,\n            style: const TextStyle(fontSize: 14, color: Colors.black),\n          ),\n          Container(\n            height: 1.0,\n            color: Colors.black12,\n          ),\n        ],\n      ),\n    );\n  }\n}\n"
+        }
+    ]
+}

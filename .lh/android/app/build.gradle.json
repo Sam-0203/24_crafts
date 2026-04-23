@@ -1,0 +1,58 @@
+{
+    "sourceFile": "android/app/build.gradle",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 10,
+            "patches": [
+                {
+                    "date": 1766400008258,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766400071039,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -39,9 +39,9 @@\n \n     defaultConfig {\n         applicationId \"com.example.casting\"\n         minSdkVersion 21\n-        targetSdkVersion 34 // Set targetSdkVersion here\n+        targetSdkVersion 35 // Set targetSdkVersion here\n         versionCode flutterVersionCode.toInteger()\n         versionName flutterVersionName\n         multiDexEnabled true\n     }\n"
+                },
+                {
+                    "date": 1766402081602,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n plugins {\n     id \"com.android.application\"\n-    id \"kotlin-android\"\n+    id \"kotlin-android\"\\\n     id \"dev.flutter.flutter-gradle-plugin\"\n }\n \n def localProperties = new Properties()\n"
+                },
+                {
+                    "date": 1766402723415,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,8 @@\n plugins {\n     id \"com.android.application\"\n-    id \"kotlin-android\"\\\n+    id \"kotlin-android\"\n+    id 'org.jetbrains.kotlin.android'\n     id \"dev.flutter.flutter-gradle-plugin\"\n }\n \n def localProperties = new Properties()\n@@ -77,8 +78,8 @@\n \n dependencies {\n     implementation 'com.google.android.gms:play-services-auth:21.3.0'\n     implementation 'com.facebook.android:facebook-android-sdk:18.0.0'\n-    implementation \"org.jetbrains.kotlin:kotlin-stdlib:1.9.24\"\n+    // implementation \"org.jetbrains.kotlin:kotlin-stdlib:1.9.24\"\n     implementation('com.google.android.exoplayer:exoplayer:2.19.1')\n     implementation 'androidx.multidex:multidex:2.0.1'\n }\n"
+                },
+                {
+                    "date": 1766402891012,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -78,8 +78,8 @@\n \n dependencies {\n     implementation 'com.google.android.gms:play-services-auth:21.3.0'\n     implementation 'com.facebook.android:facebook-android-sdk:18.0.0'\n-    // implementation \"org.jetbrains.kotlin:kotlin-stdlib:1.9.24\"\n+    implementation \"org.jetbrains.kotlin:kotlin-stdlib:1.9.24\"\n     implementation('com.google.android.exoplayer:exoplayer:2.19.1')\n     implementation 'androidx.multidex:multidex:2.0.1'\n }\n"
+                },
+                {
+                    "date": 1766763994982,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -24,9 +24,9 @@\n }\n \n android {\n     namespace \"com.example.casting\"\n-    compileSdkVersion 35\n+    compileSdkVersion 36\n     ndkVersion flutter.ndkVersion\n \n     compileOptions {\n         sourceCompatibility JavaVersion.VERSION_11\n@@ -39,9 +39,9 @@\n \n \n     defaultConfig {\n         applicationId \"com.example.casting\"\n-        minSdkVersion 21\n+        minSdkVersion flutter.minSdkVersion\n         targetSdkVersion 35 // Set targetSdkVersion here\n         versionCode flutterVersionCode.toInteger()\n         versionName flutterVersionName\n         multiDexEnabled true\n@@ -64,9 +64,9 @@\n         }\n         release {\n             minifyEnabled true\n             shrinkResources true\n-            signingConfig signingConfigs.debug\n+            signingConfig signingConfigs.\n         }\n     }\n \n }\n"
+                },
+                {
+                    "date": 1766828255039,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -64,9 +64,9 @@\n         }\n         release {\n             minifyEnabled true\n             shrinkResources true\n-            signingConfig signingConfigs.\n+            signingConfig signingConfigs.debug\n         }\n     }\n \n }\n"
+                },
+                {
+                    "date": 1767681934453,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -51,9 +51,18 @@\n     sourceSets {\n         main.java.srcDirs += 'src/main/kotlin'\n     }\n \n+     signingConfigs {\n+        release {\n+            storeFile file(\"keystore.jks\")\n+            storePassword \"YOUR_STORE_PASSWORD\"\n+            keyAlias \"YOUR_KEY_ALIAS\"\n+            keyPassword \"YOUR_KEY_PASSWORD\"\n+        }\n+    }\n \n+\n     buildTypes {\n         debug {\n             ndk {\n                 debugSymbolLevel 'SYMBOL_TABLE'\n"
+                },
+                {
+                    "date": 1768210773127,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -44,8 +44,13 @@\n         targetSdkVersion 35 // Set targetSdkVersion here\n         versionCode flutterVersionCode.toInteger()\n         versionName flutterVersionName\n         multiDexEnabled true\n+\n+        ndk {\n+    abiFilters \"arm64-v8a\"\n+}\n+\n     }\n \n    \n     sourceSets {\n"
+                },
+                {
+                    "date": 1768210784463,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -46,9 +46,9 @@\n         versionName flutterVersionName\n         multiDexEnabled true\n \n         ndk {\n-    abiFilters \"arm64-v8a\"\n+      abiFilters \"arm64-v8a\"\n }\n \n     }\n \n"
+                },
+                {
+                    "date": 1768210796843,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -46,10 +46,10 @@\n         versionName flutterVersionName\n         multiDexEnabled true\n \n         ndk {\n-      abiFilters \"arm64-v8a\"\n-}\n+        abiFilters \"arm64-v8a\"\n+    }\n \n     }\n \n    \n"
+                }
+            ],
+            "date": 1766400008258,
+            "name": "Commit-0",
+            "content": "plugins {\n    id \"com.android.application\"\n    id \"kotlin-android\"\n    id \"dev.flutter.flutter-gradle-plugin\"\n}\n\ndef localProperties = new Properties()\ndef localPropertiesFile = rootProject.file('local.properties')\nif (localPropertiesFile.exists()) {\n    localPropertiesFile.withReader('UTF-8') { reader ->\n        localProperties.load(reader)\n    }\n}\n\ndef flutterVersionCode = localProperties.getProperty('flutter.versionCode')\nif (flutterVersionCode == null) {\n    flutterVersionCode = '1'\n}\n\ndef flutterVersionName = localProperties.getProperty('flutter.versionName')\nif (flutterVersionName == null) {\n    flutterVersionName = '1.0'\n}\n\nandroid {\n    namespace \"com.example.casting\"\n    compileSdkVersion 35\n    ndkVersion flutter.ndkVersion\n\n    compileOptions {\n        sourceCompatibility JavaVersion.VERSION_11\n        targetCompatibility JavaVersion.VERSION_11\n    }\n\n     kotlinOptions {\n        jvmTarget = '11'\n    }\n\n\n    defaultConfig {\n        applicationId \"com.example.casting\"\n        minSdkVersion 21\n        targetSdkVersion 34 // Set targetSdkVersion here\n        versionCode flutterVersionCode.toInteger()\n        versionName flutterVersionName\n        multiDexEnabled true\n    }\n\n   \n    sourceSets {\n        main.java.srcDirs += 'src/main/kotlin'\n    }\n\n\n    buildTypes {\n        debug {\n            ndk {\n                debugSymbolLevel 'SYMBOL_TABLE'\n            }\n            minifyEnabled true\n            shrinkResources true\n            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'\n        }\n        release {\n            minifyEnabled true\n            shrinkResources true\n            signingConfig signingConfigs.debug\n        }\n    }\n\n}\n\n\nflutter {\n    source '../..'\n}\n\ndependencies {\n    implementation 'com.google.android.gms:play-services-auth:21.3.0'\n    implementation 'com.facebook.android:facebook-android-sdk:18.0.0'\n    implementation \"org.jetbrains.kotlin:kotlin-stdlib:1.9.24\"\n    implementation('com.google.android.exoplayer:exoplayer:2.19.1')\n    implementation 'androidx.multidex:multidex:2.0.1'\n}\n"
+        }
+    ]
+}

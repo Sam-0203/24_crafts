@@ -1,0 +1,30 @@
+{
+    "sourceFile": "lib/pages/errorhanling/noInternet_screen.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1766896256154,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766896272271,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,4 @@\n import 'package:flutter/material.dart';\n import 'package:flutter_svg/svg.dart';\n \n-InternetService\n+\n"
+                },
+                {
+                    "date": 1766896283509,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,4 @@\n import 'package:flutter/material.dart';\n import 'package:flutter_svg/svg.dart';\n \n-\n+InternetService\n"
+                },
+                {
+                    "date": 1766896293444,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,46 @@\n import 'package:flutter/material.dart';\n import 'package:flutter_svg/svg.dart';\n \n-InternetService\n+class NoInternetScreen extends StatelessWidget {\n+  const NoInternetScreen({super.key});\n+\n+  @override\n+  Widget build(BuildContext context) {\n+    final size = MediaQuery.of(context).size;\n+    final isTablet = size.width > 600;\n+\n+    return Scaffold(\n+      body: Center(\n+        child: Padding(\n+          padding: const EdgeInsets.all(24),\n+          child: Column(\n+            mainAxisAlignment: MainAxisAlignment.center,\n+            children: [\n+              SvgPicture.asset(\n+                'assets/icons/nointernet.svg',\n+                width: isTablet ? 220 : 150,\n+              ),\n+              const SizedBox(height: 24),\n+              Text(\n+                'No Internet Connection',\n+                style: TextStyle(\n+                  fontSize: isTablet ? 22 : 18,\n+                  fontWeight: FontWeight.w600,\n+                ),\n+              ),\n+              const SizedBox(height: 8),\n+              Text(\n+                'Please check your network and try again',\n+                textAlign: TextAlign.center,\n+                style: TextStyle(\n+                  fontSize: isTablet ? 16 : 14,\n+                  color: Colors.grey,\n+                ),\n+              ),\n+            ],\n+          ),\n+        ),\n+      ),\n+    );\n+  }\n+}\n"
+                }
+            ],
+            "date": 1766896256154,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\nimport 'package:flutter_svg/svg.dart';\n\nInternetService\n"
+        }
+    ]
+}

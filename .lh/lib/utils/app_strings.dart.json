@@ -1,0 +1,46 @@
+{
+    "sourceFile": "lib/utils/app_strings.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 7,
+            "patches": [
+                {
+                    "date": 1766742378365,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1766742385623,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,6 @@\n- // App\n+class AppStrings {\n+  // App\n   static const String appName = 'Casting';\n \n   // General\n   static const String loading = 'Loading...';\n@@ -29,5 +30,6 @@\n   // Errors\n   static const String networkError =\n       'Network error. Please check your internet connection.';\n   static const String profileFetchError =\n-      'Failed to fetch profile data. Please try again.';\n\\ No newline at end of file\n+      'Failed to fetch profile data. Please try again.';\n+}\n"
+                },
+                {
+                    "date": 1766742556233,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,8 +22,10 @@\n   static const String careerDesc =\n       'Connect with production companies directly-- no agents, no delays. '\n       'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n \n+      \n+\n   // Auth\n   static const String login = 'Login';\n   static const String signup = 'Sign Up';\n \n"
+                },
+                {
+                    "date": 1766742565394,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,9 +22,9 @@\n   static const String careerDesc =\n       'Connect with production companies directly-- no agents, no delays. '\n       'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n \n-      \n+  //Validdations\n \n   // Auth\n   static const String login = 'Login';\n   static const String signup = 'Sign Up';\n"
+                },
+                {
+                    "date": 1766742571191,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -22,9 +22,10 @@\n   static const String careerDesc =\n       'Connect with production companies directly-- no agents, no delays. '\n       'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n \n-  //Validdations\n+  //Validations\n+  \n \n   // Auth\n   static const String login = 'Login';\n   static const String signup = 'Sign Up';\n"
+                },
+                {
+                    "date": 1766742614947,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -23,8 +23,9 @@\n       'Connect with production companies directly-- no agents, no delays. '\n       'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n \n   //Validations\n+  static const String profilePicRequired = 'Profile picture is required';\n   \n \n   // Auth\n   static const String login = 'Login';\n"
+                },
+                {
+                    "date": 1766742624623,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -24,9 +24,9 @@\n       'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n \n   //Validations\n   static const String profilePicRequired = 'Profile picture is required';\n-  static const Stt\n+  static const St\n \n   // Auth\n   static const String login = 'Login';\n   static const String signup = 'Sign Up';\n"
+                },
+                {
+                    "date": 1766742655256,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -24,9 +24,9 @@\n       'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n \n   //Validations\n   static const String profilePicRequired = 'Profile picture is required';\n-  static const String organizationNameRequired = ''\n+  static const String organizationNameRequired = 'Organization name is required'\n \n   // Auth\n   static const String login = 'Login';\n   static const String signup = 'Sign Up';\n"
+                }
+            ],
+            "date": 1766742378365,
+            "name": "Commit-0",
+            "content": " // App\n  static const String appName = 'Casting';\n\n  // General\n  static const String loading = 'Loading...';\n  static const String retry = 'Retry';\n  static const String error = 'Something went wrong';\n\n  // Splash / Onboarding\n  static const String welcomeTitle = 'Welcome to Your Big Break';\n  static const String welcomeDesc =\n      'Connect with production companies directly-- no agents, no delays. '\n      'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n\n  static const String talentTitle = 'For Every Talent, A Stage';\n  static const String talentDesc =\n      'From actors to sound wizards, cinematographers to set designers--'\n      'find projects that value your unique talents. Apply directly to roles and let your skill shine.';\n\n  static const String careerTitle = 'Lights, Camera... Your Career!';\n  static const String careerDesc =\n      'Connect with production companies directly-- no agents, no delays. '\n      'Discover roles that match your talent and bring your craft to the screen faster than ever!';\n\n  // Auth\n  static const String login = 'Login';\n  static const String signup = 'Sign Up';\n\n  // Errors\n  static const String networkError =\n      'Network error. Please check your internet connection.';\n  static const String profileFetchError =\n      'Failed to fetch profile data. Please try again.';"
+        }
+    ]
+}
