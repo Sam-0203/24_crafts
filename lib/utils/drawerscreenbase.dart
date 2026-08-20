@@ -1,4 +1,4 @@
-import 'package:casting/pages/organization/home_screen_org.dart';
+import 'package:casting/pages/screens/organization/home_screen_org.dart';
 import 'package:flutter/material.dart';
 
 // class DrawerScreenBase extends StatelessWidget {

@@ -4,7 +4,6 @@ description: "A new Flutter project."
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
-
 # The following defines the version and build number for your application.
 # A version number is three numbers separated by dots, like 1.2.43
 # followed by an optional build number separated by a +.
@@ -17,11 +16,11 @@ publish_to: "none" # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: ">=3.3.4 <4.0.0"
-  
+
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
 # consider running `flutter pub upgrade --major-versions`. Alternatively,
@@ -59,7 +58,6 @@ dependencies:
   keyboard_actions: ^4.2.0
   provider: ^6.1.2
 
-
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.6
@@ -69,13 +67,8 @@ dependencies:
   package_info_plus: ^8.0.0
   rename: ^3.1.0
 
-
-  
 # flutter_native_splash:
 #   enabled: false
-
-
-
 
 dev_dependencies:
   flutter_test:
@@ -92,17 +85,11 @@ dev_dependencies:
 # dependency_overrides:
 #   wakelock_plus: ^1.4.0  # Specify the version you want to use
 
-
-
 flutter_launcher_icons:
   android: true
   ios: true
   image_path: "assets/images/1024.png"
   remove_alpha_ios: true
-
-
-
-
 
 # flutter_native_splash:
 #   color: "#FFFFFF"
@@ -112,13 +99,6 @@ flutter_launcher_icons:
 #     color: "#FFFFFF"
 #     android_gravity: fill
 #   ios_content_mode: scaleAspectFit
-
-
-
-
-
-  
-  
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -136,7 +116,6 @@ flutter:
     - assets/icons/
     - assets/videos/splashs.mp4
   #   - images/a_dot_ham.jpeg
-  
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/assets-and-images/#resolution-aware

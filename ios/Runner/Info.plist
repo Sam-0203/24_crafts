@@ -36,11 +36,11 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>This app requires camera access to take photos.</string>
+	<string>This app needs camera access</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>This app requires permission to save photos to your library.</string>
+	<string>This app saves images</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>This app requires access to your photo library to upload and select photos.</string>
+	<string>This app needs gallery access</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>

@@ -13,6 +13,7 @@ class StorageUtil {
 
   static Future<void> removeToken(String loginType) async {
     final SharedPreferences prefs = await SharedPreferences.getInstance();
+    print('Removing token for loginType: $loginType');
     await prefs.remove('token_$loginType');
   }
 
@@ -98,6 +99,18 @@ class StorageUtil {
   static Future<String?> getLoginType() async {
     final SharedPreferences prefs = await SharedPreferences.getInstance();
     return prefs.getString('loginType');
+  }
+
+  // Save login mobile number (10 digits, without country code)
+  static Future<void> saveLoginMobile(String mobile) async {
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    await prefs.setString('loginMobile', mobile);
+  }
+
+  // Get login mobile number
+  static Future<String?> getLoginMobile() async {
+    final SharedPreferences prefs = await SharedPreferences.getInstance();
+    return prefs.getString('loginMobile');
   }
 
   // Save bool value (example: onboarding_done)

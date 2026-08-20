@@ -1,6 +1,6 @@
-import 'package:casting/pages/apiservice/apiconstants.dart';
-import 'package:casting/pages/model/artistmodel/coremodel/delete_model.dart';
-import 'package:casting/pages/model/artistmodel/coremodel/privacy_model.dart';
+import 'package:casting/service/apiservice/apiconstants.dart';
+import 'package:casting/model/coremodel/delete_model.dart';
+import 'package:casting/model/coremodel/privacy_model.dart';
 import 'package:casting/repository/core_repo.dart';
 import 'package:casting/utils/sealed_class.dart';
 import 'package:casting/utils/storageUtil.dart';

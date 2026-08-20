@@ -1,5 +1,5 @@
-import 'package:casting/pages/apiservice/apiservices_artist.dart';
-import 'package:casting/pages/model/artistmodel/register_artist_data.dart';
+import 'package:casting/service/apiservice/apiservices_artist.dart';
+import 'package:casting/model/artistmodel/register_artist_data.dart';
 import 'package:flutter/material.dart';
 
 class CreateArtistViewModel extends ChangeNotifier {
@@ -15,24 +15,25 @@ class CreateArtistViewModel extends ChangeNotifier {
   final ApiServicesArtist _apiService = ApiServicesArtist();
 
   Future<void> createArtist(
-      BuildContext context,
-      String token,
-      String loginType,
-      String account_type,
-      String fullname,
-      String mobile,
-      String email,
-      String gender,
-      String age,
-      String height,
-      String weight,
-      String bio,
-      String membership,
-      String location,
-      String certificates,
-      String reference,
-      bool is_registered,
-      String profilePic) async {
+    BuildContext context,
+    String token,
+    String fullname,
+    String mobile,
+    String email,
+    String gender,
+    String age,
+    String height,
+    String weight,
+    String bio,
+    String membership,
+    String location,
+    String certificates,
+    String reference,
+    bool is_registered,
+    String profilePic,
+    List<int> languages,
+    List<int> intersts,
+  ) async {
     _isLoading = true;
     _error = null;
     _createdArtist = null;
@@ -40,24 +41,25 @@ class CreateArtistViewModel extends ChangeNotifier {
 
     try {
       _createdArtist = await _apiService.createArtist(
-          context,
-          token,
-          loginType,
-          account_type,
-          fullname,
-          mobile,
-          email,
-          gender,
-          age,
-          height,
-          weight,
-          bio,
-          membership,
-          location,
-          certificates,
-          reference,
-          is_registered,
-          profilePic);
+        context,
+        token,
+        fullname,
+        mobile,
+        email,
+        gender,
+        age,
+        height,
+        weight,
+        bio,
+        membership,
+        location,
+        certificates,
+        reference,
+        is_registered,
+        profilePic,
+        languages,
+        intersts,
+      );
     } catch (e) {
       _error = e.toString();
     } finally {

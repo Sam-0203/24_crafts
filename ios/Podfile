@@ -1,5 +1,5 @@
 # Uncomment this line to define a global platform for your project
-platform :ios, '13.0'
+platform :ios, '12.0'
 
 
 # CocoaPods analytics sends network stats synchronously affecting flutter build latency.
@@ -28,7 +28,7 @@ require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelpe
 
 flutter_ios_podfile_setup
 
-  use_frameworks!
+  use_frameworks! :linkage => :static
   use_modular_headers!
 
 target 'Runner' do
@@ -41,21 +41,28 @@ end
 
 post_install do |installer|
   installer.pods_project.targets.each do |target|
+
+    # Flutter default
     flutter_additional_ios_build_settings(target)
+
     target.build_configurations.each do |config|
+
+      # iOS version
       config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'
 
-      # Simulator only
+      # Simulator fix
       config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = 'arm64'
 
-      # Real device - no exclusions
+      # Real device cleanup
       config.build_settings.delete('EXCLUDED_ARCHS')
       config.build_settings.delete('EXCLUDED_ARCHS[sdk=iphoneos*]')
+
+      # 🔥 GoogleUtilities fix (important)
+      config.build_settings['CLANG_ALLOW_NON_MODULAR_INCLUDES_IN_FRAMEWORK_MODULES'] = 'YES'
+
     end
   end
 end
-
-
 
 # post_install do |installer|
 #   installer.pods_project.targets.each do |target|

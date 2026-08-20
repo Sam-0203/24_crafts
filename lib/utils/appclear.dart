@@ -22,9 +22,10 @@ class AppClear {
   static Future<void> clearSession() async {
     final prefs = await SharedPreferences.getInstance();
 
-    await prefs.remove('artist_token');
-    await prefs.remove('org_token');
-    await prefs.remove('login_type');
+    await prefs.remove('token_artist');
+    await prefs.remove('token_organization');
+    await prefs.remove('loginType');
+    await prefs.remove('loginMobile');
     await prefs.remove('artist_name');
     await prefs.remove('artist_profile');
     await prefs.remove('org_name');
